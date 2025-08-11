@@ -1,0 +1,89 @@
+Q: What are your hospital opening hours?
+A: We are open Monday to Saturday from 8:00 AM to 8:00 PM, and Sunday from 9:00 AM to 5:00 PM.
+
+Q: How can I book an appointment?
+A: You can book an appointment through our website, mobile app, or by calling our reception desk at 123-456-7890.
+
+Q: Do you accept walk-in patients?
+A: Yes, we accept walk-ins, but priority is given to patients with confirmed appointments.
+
+Q: Which doctors are available today?
+A: Please provide the specialty you need, and I can share today’s available doctors.
+
+Q: Can I book a same-day appointment?
+A: Yes, if slots are available. Same-day appointments are usually limited, so early booking is recommended.
+
+Q: How do I cancel or reschedule my appointment?
+A: Call our reception at least 24 hours before your scheduled time or use our online booking portal.
+
+Q: Do you have female doctors?
+A: Yes, we have female doctors in multiple specialties, including general medicine, gynecology, and pediatrics.
+
+Q: What is the consultation fee for general medicine?
+A: The standard consultation fee for general medicine is $50.
+
+Q: Do you offer pediatric services?
+A: Yes, we have pediatricians available Monday to Saturday from 9:00 AM to 6:00 PM.
+
+Q: How long is the average waiting time?
+A: Waiting times vary but are usually 10–20 minutes for scheduled appointments.
+
+Q: Do you have emergency services?
+A: Yes, our emergency department operates 24/7.
+
+Q: Which insurance companies do you work with?
+A: We work with most major insurance providers. You can share your insurance name for confirmation.
+
+Q: Do you offer telemedicine consultations?
+A: Yes, we provide online consultations via video call for most specialties.
+
+Q: Can I get a doctor’s note for work?
+A: Yes, doctors can issue medical certificates during your consultation if required.
+
+Q: How do I prepare for my appointment?
+A: Bring a valid ID, insurance card, and any previous medical reports or test results.
+
+Q: Do you have specialists for cardiology?
+A: Yes, we have cardiologists available on Monday, Wednesday, and Friday.
+
+Q: Are lab tests done at the hospital?
+A: Yes, we have an in-house diagnostic lab for blood tests, X-rays, and other investigations.
+
+Q: Can I get my lab results online?
+A: Yes, lab results are available through our secure patient portal.
+
+Q: Do you provide vaccination services?
+A: Yes, we offer vaccinations for children and adults.
+
+Q: Is parking available at the hospital?
+A: Yes, we provide free parking for all patients and visitors.
+
+Q: Can I bring someone with me to the appointment?
+A: Yes, you may bring a companion unless otherwise restricted for medical or safety reasons.
+
+Q: How can I contact my doctor directly?
+A: For privacy reasons, direct contact is not available. Please leave a message with reception.
+
+Q: Do you have orthopedic specialists?
+A: Yes, orthopedic doctors are available Tuesday and Thursday from 10:00 AM to 4:00 PM.
+
+Q: Do you treat dental issues?
+A: Yes, our dental clinic is open Monday to Saturday from 9:00 AM to 7:00 PM.
+
+Q: Can I pay with a credit card?
+A: Yes, we accept credit cards, debit cards, and cash.
+
+Q: Do you provide maternity services?
+A: Yes, our maternity ward is available with obstetricians on call 24/7.
+
+Q: Are you wheelchair accessible?
+A: Yes, our hospital is fully wheelchair accessible.
+
+Q: How soon can I get an MRI appointment?
+A: MRI appointments are usually available within 2–3 days.
+
+Q: Do you offer home visit services?
+A: Home visits are available in special cases; please call to check eligibility.
+
+Q: What languages do your doctors speak?
+A: Most of our doctors speak English, and many also speak Spanish, Hindi, and Arabic.
